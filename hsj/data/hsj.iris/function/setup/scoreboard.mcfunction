@@ -4,8 +4,8 @@
 #
 # @within hsj.iris:setup/load
 
-scoreboard objectives add hsj.iris dummy {"text": "CNK Iris", "color": "gold"}
-scoreboard objectives add hsj.iris.id dummy {"text": "CNK Iris entity IDs", "color": "gold"}
+scoreboard objectives add hsj.iris dummy {"text": "hsj Iris", "color": "gold"}
+scoreboard objectives add hsj.iris.id dummy {"text": "hsj Iris entity IDs", "color": "gold"}
 
 scoreboard players set $-1 hsj.iris -1
 scoreboard players set $2 hsj.iris 2

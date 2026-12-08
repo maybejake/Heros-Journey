@@ -1,4 +1,5 @@
 {"values":[
     "minecraft:chests/jungle_temple",
-    {"id":"myriad:chests/jungle_template/common", "required":false}
+    {"id":"myriad:chests/jungle_temple/common", "required":false},
+    {"id":"nova_structures:chests/jungle_temple_treasure", "required":false}
 ]}

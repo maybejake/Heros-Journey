@@ -1,4 +1,5 @@
 {"values":[
     "minecraft:chests/desert_pyramid",
-    {"id":"myriad:chests/badlands_temple", "required":false}
+    {"id":"myriad:chests/badlands_temple", "required":false},
+    {"id":"nova_structures:chests/desert_temple/desert_temple_lesser", "required":false}
 ]}

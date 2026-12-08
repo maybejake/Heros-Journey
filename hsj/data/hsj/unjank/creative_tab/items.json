@@ -1,0 +1,27 @@
+{
+  "title": "Hero's Journey",
+  "icon": {
+    "id": "minecraft:poisonous_potato",
+    "components": {
+      "minecraft:item_model": "hsj:eldritch_eye"
+    }
+  },
+  "items": [
+    {"type": "unjank:loot", "loot": "hsj:amber_eye"},
+    {"type": "unjank:loot", "loot": "hsj:aquatic_eye"},
+    {"type": "unjank:loot", "loot": "hsj:archaic_eye"},
+    {"type": "unjank:loot", "loot": "hsj:bound_eye"},
+    {"type": "unjank:loot", "loot": "hsj:chimeric_eye"},
+    {"type": "unjank:loot", "loot": "hsj:creeping_eye"},
+    {"type": "unjank:loot", "loot": "hsj:curious_eye"},
+    {"type": "unjank:loot", "loot": "hsj:elder_eye"},
+    {"type": "unjank:loot", "loot": "hsj:eldritch_eye"},
+    {"type": "unjank:loot", "loot": "hsj:forged_eye"},
+    {"type": "unjank:loot", "loot": "hsj:golden_eye"},
+    {"type": "unjank:loot", "loot": "hsj:ominous_eye"},
+    {"type": "unjank:loot", "loot": "hsj:opulent_eye"},
+    {"type": "unjank:loot", "loot": "hsj:queens_eye"},
+    {"type": "unjank:loot", "loot": "hsj:spellbound_eye"},
+    {"type": "unjank:loot", "loot": "hsj:withered_eye"}
+  ]
+}

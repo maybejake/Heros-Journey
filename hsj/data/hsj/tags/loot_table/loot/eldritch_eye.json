@@ -1,3 +1,4 @@
 {"values":[
-    "minecraft:chests/ancient_city"
+    "minecraft:chests/ancient_city",
+    {"id":"nova_structures:chests/ancient_city", "required":false}
 ]}

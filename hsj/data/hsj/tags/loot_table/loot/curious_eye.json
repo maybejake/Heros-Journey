@@ -1,3 +1,4 @@
 {"values":[
-    "minecraft:chests/pillager_outpost"
+    "minecraft:chests/pillager_outpost",
+    {"id":"nova_structures:chests/pillager_outpost_treasure", "required":false}
 ]}
